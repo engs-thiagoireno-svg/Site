@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscrição - Festival Music Night</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #69757cb1; 
+            color: rgb(0, 0, 0);
+            text-align: center;
+            margin: 0;
+            
+        }
+
+        header{
+            background: rgb(203, 214, 222);
+            padding: 20px;
+        }
+
+        section{
+            margin: 30px;
+        }
+
+        table{
+            margin: auto;
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th, td{
+            border: 1px solid rgb(0, 0, 0);
+            padding: 10px;
+        }
+
+        form{
+            background: #ffffff58;
+            padding: 25px;
+            width: 300px;
+            margin: auto;
+            border-radius: 30px;
+        }
+
+        input, button{
+            margin: 5px 0;
+            width: 100%;
+            padding: 2px;
+            background-color: #f8f8f8;
+            border: 1px solid #000000;
+    }
+        
+
+        button{
+            background: #f1f8f9;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body> 
+
+<header>
+    <h1>  
+         <p>O Grande Show</p>
+    </h1>
+    
+</header>
+
+
+<!-- IMAGEM -->
+<section>
+    <h2>Garanta já o seu ingresso!</h2>
+    <img src="show.jpg" alt="Palco do evento musical à noite" style="width:90%; max-width:600px; border-radius:10px;">
+
+<!-- VÍDEO -->
+<section>
+    <h2>Vídeo Promocional</h2>
+
+    <iframe
+        width="700"
+        height="300"
+        src="https://www.youtube.com/embed/T8yy024gfuM"
+        title="Vídeo Promocional"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+<!-- TABELA DE HORÁRIOS -->
+<section>
+    <h2>Horários dos Shows</h2>
+
+    <table>
+        <tr>
+            <th>Horário</th>
+            <th>Artista/Banda</th>
+            <th>Palco</th>
+        </tr>
+
+        <tr>
+            <td>18:00</td>
+            <td>Banda RockStar</td>
+            <td>Principal</td>
+        </tr>
+
+        <tr>
+            <td>19:30</td>
+            <td>DJ Night</td>
+            <td>Eletrônico</td>
+        </tr>
+
+        <tr>
+            <td>21:00</td>
+            <td>Pop Live</td>
+            <td>Principal</td>
+        </tr>
+    </table>
+</section>
+
+
+<!-- FORMULÁRIO -->
+<section>
+    <h2>Inscrição</h2>
+
+    <form id="formInscricao">
+
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="email" id="email" placeholder="E-mail" required>
+        <input type="tel" id="telefone" placeholder="Telefone" required>
+
+        <p>Tipo de ingresso:</p>
+
+        <label><input type="radio" name="ingresso" value="Pista"> Pista</label><br>
+        <label><input type="radio" name="ingresso" value="VIP"> VIP</label><br>
+        <label><input type="radio" name="ingresso" value="Camarote"> Camarote</label><br><br>
+
+        <label>
+            <input type="checkbox" id="newsletter">
+            Receber atualizações por e-mail
+        </label>
+
+        <br><br>
+
+        <button type="submit">Enviar Inscrição</button>
+
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
